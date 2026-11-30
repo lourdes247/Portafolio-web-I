@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portafolio | Mauricio Hurtado</title>
+  <!-- Rutas subiendo un nivel hacia la raíz -->
+  <link rel="stylesheet" href="../css/bootstrap.min.css">
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body class="bg-light">
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="../index.html">← Volver al Inicio</a>
+      <span class="navbar-text text-white">Portafolio Individual · Mauricio Hurtado</span>
+    </div>
+  </nav>
+
+  <!-- Encabezado del estudiante -->
+  <header class="py-5 bg-white border-bottom">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-8">
+          <span class="badge bg-success mb-2">Estudiante 1</span>
+          <h1 class="fw-bold">Mauricio Hurtado</h1>
+          <p class="text-muted mb-0">
+            Actividades y prácticas desarrolladas durante el semestre en <strong>Desarrollo Web I</strong>, organizadas por unidades de aprendizaje.
+          </p>
+        </div>
+        <div class="col-lg-4 text-lg-end mt-3 mt-lg-0">
+          <span class="badge bg-secondary fs-6" id="contadorActividades">Total: 0 actividades</span>
+        </div>
+      </div>
+
+      <!-- Filtros con JavaScript -->
+      <div class="mt-4 d-flex flex-wrap gap-2">
+        <button class="btn btn-dark btn-sm filtro-btn active" data-filtro="todos">Todas</button>
+        <button class="btn btn-outline-dark btn-sm filtro-btn" data-filtro="html">Unidad 1: HTML5</button>
+        <button class="btn btn-outline-dark btn-sm filtro-btn" data-filtro="css">Unidad 2: CSS / Bootstrap</button>
+        <button class="btn btn-outline-dark btn-sm filtro-btn" data-filtro="js">Unidad 3: JavaScript</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Listado de Actividades -->
+  <main class="container my-5">
+    <div class="row g-4" id="contenedorActividades">
+
+      <!-- ACTIVIDAD 1 -->
+      <div class="col-md-6 col-lg-4 actividad-item" data-categoria="html">
+        <div class="card h-100 shadow-sm border-0">
+          <!-- Captura de pantalla en local -->
+          <img src="C:\Users\Cuenta de Invitados\Pictures\Screenshots\Captura de pantalla 2026-11-29 204257.png" class="card-img-top border-bottom" style="height: 190px; object-fit: cover;" alt="Captura Actividad 1">
+          <div class="card-body d-flex flex-column">
+            <span class="badge bg-warning text-dark align-self-start mb-2">HTML5</span>
+            <!-- Título -->
+            <h2 class="h5 card-title fw-bold">Actividad 01: Internet y web</h2>
+            <!-- Descripción -->
+            <p class="card-text text-muted small">
+              Objetivo: - paginas web y sus ip
+buscar 15 paginas web y traducir sus ip (documentar comandos, captura de la pagina)
+5 ejemplos de sistemas web (direccion url y una capturas o imagen)
+10 navegadores poco conocidos (nombre, direccion url, colocar imagen o captura)
+buscar los tipos de paginas web (minimo 7 tipos)
+- redes sociales
+- noticias
+- educativas.
+de cada categoria buscar 5 ejemplos (direccion url y una captura de la pagina)
+            </p>
+            <!-- Vista previa real -->
+            <a href="index.html" target="_blank" class="btn btn-primary btn-sm mt-auto">
+              Vista previa
+            </a>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- ACTIVIDAD 2 -->
+      <div class="col-md-6 col-lg-4 actividad-item" data-categoria="css">
+        <div class="card h-100 shadow-sm border-0">
+          <img src="https://univalleedu.sharepoint.com/:i:/r/sites/SCZ-2_2026-ProgramacinWebI-GrupoB/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FSCZ%2D2%5F2026%2DProgramacinWebI%2DGrupoB%2FShared%20Documents%2FUnidad%201%2FWhatsApp%20Image%202026%2D08%2D14%20at%208%2E40%2E10%20AM%2Ejpeg&parent=%2Fsites%2FSCZ%2D2%5F2026%2DProgramacinWebI%2DGrupoB%2FShared%20Documents%2FUnidad%201&p=true&share=cQrIDOYB2mWzTbREjGW0vhI8EgUB4z%5FfwWCZ%2DdC5k6pOY2xvmA" class="card-img-top border-bottom" style="height: 190px; object-fit: cover;" alt="Captura Actividad 2">
+          <div class="card-body d-flex flex-column">
+            <span class="badge bg-info text-dark align-self-start mb-2">CSS3</span>
+            <h2 class="h5 card-title fw-bold"> Actividad 2: Practica con servidores (xampp) </h2>
+            <p class="card-text text-muted small">
+              Objetivo: En esta tarea solo se colocara las calificaciones de la practica de xampp y un primer sitio web en entorno local.
+            </p>
+            <a href="index.html" target="_blank" class="btn btn-primary btn-sm mt-auto">
+              Vista previa
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- ACTIVIDAD 3 -->
+      <div class="col-md-6 col-lg-4 actividad-item" data-categoria="js">
+        <div class="card h-100 shadow-sm border-0">
+          <img src="C:\Users\Cuenta de Invitados\Pictures\Screenshots\Captura de pantalla 2026-11-29 205729.png" class="card-img-top border-bottom" style="height: 190px; object-fit: cover;" alt="Captura Actividad 3">
+          <div class="card-body d-flex flex-column">
+            <span class="badge bg-success align-self-start mb-2">JavaScript</span>
+            <h2 class="h5 card-title fw-bold">Actividad 03: LENGUAJES DE PROGRAMACION</h2>
+            <p class="card-text text-muted small">
+              Objetivo: Investigar lenguajes de programacion con frontend y backend
+            </p>
+            <a href="index.html" target="_blank" class="btn btn-primary btn-sm mt-auto">
+              Vista previa
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="bg-dark text-white text-center py-3 mt-5">
+    <div class="container">
+      <small>Mauricio Hurtado · Desarrollo Web I</small>
+    </div>
+  </footer>
+
+  <script src="../js/bootstrap.bundle.min.js"></script>
+  <script src="../js/main.js"></script>
+
+
+  <!-- ACTIVIDAD 4 -->
+      <div class="col-md-6 col-lg-4 actividad-item" data-categoria="js">
+        <div class="card h-100 shadow-sm border-0">
+          <img src="C:\Users\Cuenta de Invitados\Pictures\Screenshots\Captura de pantalla 2026-11-29 211205.png"  class="card-img-top border-bottom" style="height: 190px; object-fit: cover;" alt="Captura Actividad 3">
+          <div class="card-body d-flex flex-column">
+            <span class="badge bg-success align-self-start mb-2">JavaScript</span>
+            <h2 class="h5 card-title fw-bold">Actividad 04: TIPOS DE SERVIDORES</h2>
+            <p class="card-text text-muted small">
+              Objetivo: realizar una investigación del tipo de servidor asignado por grupo:
+
+
+
+Estructura de Investigación sobre un Tipo de Servidor
+
+Definiciones
+
+Explicar qué es ese tipo de servidor y cuál es su función principal dentro de una red.
+
+Protocolos asociados
+
+Mencionar los protocolos que utiliza para funcionar correctamente (por ejemplo, HTTP, FTP, SMTP).
+
+Software común
+
+Identificar los programas más utilizados para implementar ese servidor (por ejemplo, Apache, FileZilla, Microsoft Exchange).
+
+incluir una guía rápida de instalación
+
+Aplicaciones en el mundo real
+
+Describir en qué contextos se usa este servidor y dar ejemplos concretos de su aplicación.
+
+Seguridad
+
+Analizar los riesgos o vulnerabilidades comunes y las medidas que se pueden tomar para proteger el servidor.
+
+Ventajas y desventajas
+
+Presentar los beneficios de utilizar este tipo de servidor y también sus limitaciones o problemas frecuentes.
+
+Video en linea explicando la instalación del servidor
+
+Buscar un video donde se explica la instalación o configuración del servidor
+
+Fuentes consultadas
+
+detallar de que sitios web saco la información
+
+
+
+Elaborar una diapositiva de exposición para presentar en el aula
+
+
+
+Asignación de servidores
+
+
+            </p>
+            <a href="index.html" target="_blank" class="btn btn-primary btn-sm mt-auto">
+              Vista previa
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="bg-dark text-white text-center py-3 mt-5">
+    <div class="container">
+      <small>Mauricio Hurtado · Desarrollo Web I</small>
+    </div>
+  </footer>
+
+  <script src="../js/bootstrap.bundle.min.js"></script>
+  <script src="../js/main.js"></script>
+
+  <!-- ACTIVIDAD 5 -->
+      <div class="col-md-6 col-lg-4 actividad-item" data-categoria="js">
+        <div class="card h-100 shadow-sm border-0">
+         
+          <div class="card-body d-flex flex-column">
+            <span class="badge bg-success align-self-start mb-2">JavaScript</span>
+            <h2 class="h5 card-title fw-bold">Actividad 05: Resolución de cuestionarios</h2>
+            <p class="card-text text-muted small">
+              Objetivo: Resolver todas las preguntas generadas por los estudiantes de cada grupo de exposición
+Elaborar un documento con caratula y responder las preguntas del documento adjuntado. 
+
+
+            </p>
+            <a href="index.html" target="_blank" class="btn btn-primary btn-sm mt-auto">
+              Vista previa
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="bg-dark text-white text-center py-3 mt-5">
+    <div class="container">
+      <small>Mauricio Hurtado · Desarrollo Web I</small>
+    </div>
+  </footer>
+
+  <script src="../js/bootstrap.bundle.min.js"></script>
+  <script src="../js/main.js"></script>
+
+  <!-- ACTIVIDAD 6 -->
+      <div class="col-md-6 col-lg-4 actividad-item" data-categoria="js">
+        <div class="card h-100 shadow-sm border-0">
+         <img src= "https://files.uagrm.edu.bo/entidad/122/image/2c.jpg?classId=23a3dbc3-dd74-4f85-b46c-646e8f85a103&assignmentId=8dd5b5d4-c268-48c0-907d-9c28a3061b56&submissionId=7752d852-5c77-0a91-f002-4ff603ddee7c"  class="card-img-top border-bottom" style="height: 190px; object-fit: cover;" alt="Captura Actividad 6">
+          <div class="card-body d-flex flex-column">
+            <span class="badge bg-success align-self-start mb-2">JavaScript</span>
+            <h2 class="h5 card-title fw-bold">Actividad 06: HTML PRACTICA 1</h2>
+            <p class="card-text text-muted small">
+              Objetivo: Enviar su HTML y las imágenes locales
+
+Practica de
+listas
+imágenes
+enlaces
+
+            </p>
+            <a href="index.html" target="_blank" class="btn btn-primary btn-sm mt-auto">
+              Vista previa
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="bg-dark text-white text-center py-3 mt-5">
+    <div class="container">
+      <small>Mauricio Hurtado · Desarrollo Web I</small>
+    </div>
+  </footer>
+
+  <script src="../js/bootstrap.bundle.min.js"></script>
+  <script src="../js/main.js"></script>
+
+
+  <!-- ACTIVIDAD 7 -->
+      <div class="col-md-6 col-lg-4 actividad-item" data-categoria="js">
+        <div class="card h-100 shadow-sm border-0">
+         <img src= "C:\Users\Cuenta de Invitados\Pictures\Screenshots\Captura de pantalla 2026-11-29 212551.png"   class="card-img-top border-bottom" style="height: 190px; object-fit: cover;" alt="Captura Actividad 6">
+          <div class="card-body d-flex flex-column">
+            <span class="badge bg-success align-self-start mb-2">JavaScript</span>
+            <h2 class="h5 card-title fw-bold">Actividad 07: PF</h2>
+            <p class="card-text text-muted small">
+              Objetivo: Enviar su html
+enviar una captura de su codigo y su formulario a la vista
+
+Aqui un ejemplo como:
+
+            </p>
+            <a href="index.html" target="_blank" class="btn btn-primary btn-sm mt-auto">
+              Vista previa
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="bg-dark text-white text-center py-3 mt-5">
+    <div class="container">
+      <small>Mauricio Hurtado · Desarrollo Web I</small>
+    </div>
+  </footer>
+
+  <script src="../js/bootstrap.bundle.min.js"></script>
+  <script src="../js/main.js"></script>
+
+
+   
+
+
+   <!-- ACTIVIDAD 8 -->
+      <div class="col-md-6 col-lg-4 actividad-item" data-categoria="js">
+        <div class="card h-100 shadow-sm border-0">
+         <img src= "C:\Users\Cuenta de Invitados\Pictures\Screenshots\Captura de pantalla 2026-11-29 212551.png"   class="card-img-top border-bottom" style="height: 190px; object-fit: cover;" alt="Captura Actividad 6">
+          <div class="card-body d-flex flex-column">
+            <span class="badge bg-success align-self-start mb-2">JavaScript</span>
+            <h2 class="h5 card-title fw-bold">Actividad 08: Auditoria HTML</h2>
+            <p class="card-text text-muted small">
+              Objetivo: Enviar su html
+enviar una captura de su codigo y su formulario a la vista
+
+Aqui un ejemplo como:
+
+            </p>
+            <a href="index.html" target="_blank" class="btn btn-primary btn-sm mt-auto">
+              Vista previa
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="bg-dark text-white text-center py-3 mt-5">
+    <div class="container">
+      <small>Mauricio Hurtado · Desarrollo Web I</small>
+    </div>
+  </footer>
+
+  <script src="../js/bootstrap.bundle.min.js"></script>
+  <script src="../js/main.js"></script>
+
+
+  
+  
+  
+</body>
+</html>
+</body>
+</html>
