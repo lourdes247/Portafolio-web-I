@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Feminismo</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 700px; margin: 20px auto; background: #faf5fb; }
+    h1 { color: #6a1b9a; }
+    .tarjeta { border: 1px solid #ccc; padding: 10px; margin: 8px 0; background: white; }
+    button { margin: 5px 0; padding: 6px 10px; cursor: pointer; }
+  </style>
+</head>
+<body>
+
+  <h1 id="titulo">Feminismo</h1>
+  <img src="IMG/IMG1.png" width="400" height="250" style="padding: 10px;">
+  <button id="btnTitulo">Cambiar título</button>
+
+  <h2>Las olas del feminismo</h2>
+  <div class="tarjeta">Primera ola: lucha por el derecho al voto.</div>
+  <div class="tarjeta">Segunda ola: igualdad en el trabajo y en la familia.</div>
+  <div class="tarjeta">Tercera ola: diversidad y fin de la violencia de género.</div>
+  <button id="btnColor">Resaltar tarjetas</button>
+
+  <h2>Derechos conquistados</h2>
+  <ul>
+    <li>Derecho al voto</li>
+    <li>Derecho a la educación</li>
+    <li>Derecho al trabajo</li>
+    <li>Derecho a una vida libre de violencia</li>
+  </ul>
+  <button id="btnLista">Marcar derechos</button>
+
+  <h2>¿Qué tema te interesa más?</h2>
+  <label><input type="radio" name="tema" value="Educación"> Educación</label>
+  <label><input type="radio" name="tema" value="Trabajo"> Trabajo</label>
+  <label><input type="radio" name="tema" value="Salud"> Salud</label>
+  <br>
+  <button id="btnTema">Ver mi elección</button>
+  <p id="resultado"></p>
+
+  <script src="script.js"></script>
+</body>
+</html>
