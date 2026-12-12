@@ -2,42 +2,89 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Portafolio del Estudiante 2</title>
-  <link rel="stylesheet" href="../assets/bootstrap/bootstrap.min.css">
-  <link rel="stylesheet" href="../assets/css/estilos.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portafolio Web | Desarrollo Web I</title>
+  <!-- Bootstrap en local -->
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/styles.css">
 </head>
-<body>
-  <nav class="navbar navbar-dark bg-dark">
+<body class="bg-light">
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm">
     <div class="container">
-      <a class="navbar-brand" href="../index.html">Portafolio Web I</a>
-      <div class="d-flex gap-3">
-        <a class="nav-link text-white" href="../estudiante1/index.html">Lourdes</a>
-        <a class="nav-link text-white" href="../estudiante2/index.html">Estudiante 2</a>
+      <a class="navbar-brand fw-bold" href="index.html">Portafolio Web I</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menuPrincipal">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="estudiante1/index.html">Mauricio Hurtado</a></li>
+          <li class="nav-item"><a class="nav-link" >Integrante 2</a></li>
+        </ul>
       </div>
     </div>
   </nav>
-  <header class="hero text-center">
-    <div class="container">
-      <h1>Nombre Estudiante 2</h1>
-      <p>Mis actividades de Desarrollo Web I.</p>
+
+  <!-- Hero / Introducción -->
+  <header class="py-5 bg-white border-bottom">
+    <div class="container text-center">
+      <span class="badge bg-primary mb-2">Proyecto Final · Desarrollo Web I</span>
+      <h1 class="display-5 fw-bold">Portafolio de Trabajos del Semestre</h1>
+      <p class="lead text-muted mx-auto" style="max-width: 720px;">
+        Recopilación colaborativa de las prácticas, laboratorios y proyectos desarrollados en la asignatura
+        <strong>Desarrollo Web I</strong>, evidenciando nuestra evolución desde la maquetación semántica con HTML5 y
+        diseño responsivo con CSS/Bootstrap hasta la interactividad con JavaScript y el control de versiones en GitHub.
+      </p>
     </div>
   </header>
-  <main class="container py-4">
-    <div class="d-flex flex-wrap gap-2 mb-4">
-      <button type="button" class="btn btn-outline-dark filtro active" data-filtro="todas">Todas</button>
-      <button type="button" class="btn btn-outline-dark filtro" data-filtro="html">HTML</button>
-      <button type="button" class="btn btn-outline-dark filtro" data-filtro="css">CSS</button>
-      <button type="button" class="btn btn-outline-dark filtro" data-filtro="js">JavaScript</button>
-      <button type="button" class="btn btn-outline-dark filtro" data-filtro="github">GitHub</button>
+
+  <!-- Tarjetas de los dos integrantes -->
+  <main class="container my-5">
+    <h2 class="text-center fw-bold mb-4">Integrantes del Equipo</h2>
+    <div class="row g-4 justify-content-center">
+
+      <!-- Tarjeta Estudiante 1 -->
+      <div class="col-md-5">
+        <div class="card h-100 shadow-sm border-0">
+          <img src="img/estudiante1.jpg" class="card-img-top object-fit-cover" style="height: 240px;" alt="Mauricio Hurtado">
+          <div class="card-body text-center d-flex flex-column">
+            <span class="text-uppercase text-primary small fw-semibold">Estudiante 1</span>
+            <h3 class="card-title h4 mt-1">Mauricio Hurtado</h3>
+            <p class="card-text text-muted">
+              Estudiante de Ingeniería de Sistemas. Colección de prácticas de HTML5, hojas de estilo CSS, Bootstrap y JavaScript.
+            </p>
+            <a href="estudiante1/index.html" class="btn btn-primary mt-auto">Ver mis trabajos</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tarjeta Estudiante 2 -->
+      <div class="col-md-5">
+        <div class="card h-100 shadow-sm border-0">
+          <img src="img/estudiante2.jpg" class="card-img-top object-fit-cover" style="height: 240px;" alt="Nombre Integrante 2">
+          <div class="card-body text-center d-flex flex-column">
+            <span class="text-uppercase text-primary small fw-semibold">Estudiante 2</span>
+            <h3 class="card-title h4 mt-1">Nombre y Apellido</h3>
+            <p class="card-text text-muted">
+              Estudiante de Ingeniería de Sistemas. Recopilación de ejercicios, maquetación web y aplicaciones interactivas del semestre.
+            </p>
+            <a href="estudiante2/index.html" class="btn btn-primary mt-auto">Ver mis trabajos</a>
+          </div>
+        </div>
+      </div>
+
     </div>
-    <div class="row g-4">
-      <!-- Agrega aqui tus actividades -->
-      <p class="text-center">Actividades pendientes de subir.</p>
-    </div>
-    <p id="vacio" class="text-center d-none">Todavía no hay actividades en esta unidad.</p>
   </main>
-  <footer class="text-center py-4 text-muted">Desarrollo Web I</footer>
-  <script src="../assets/js/main.js"></script>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-3 mt-5">
+    <div class="container">
+      <small>Desarrollo Web I · Proyecto Final en GitHub Pages · 2026</small>
+    </div>
+  </footer>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
